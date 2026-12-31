@@ -20,9 +20,9 @@ import {
 
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 
-import { DSTLoaderSurfaceProjection } from './DSTLoaderSurfaceProjection'
+import { DSTLoaderSurfaceProjection } from './DSTLoaderSurfaceProjection.js'
 import { GLTFLoader } from 'three/addons/Addons.js'
-import { ColourPicker } from './ColourPicker'
+import { ColourPicker } from './ColourPicker.js'
 
 import { UltraHDRLoader } from 'three/addons/loaders/UltraHDRLoader.js';
 import { Slider } from './Slider'
