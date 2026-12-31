@@ -161,7 +161,7 @@ const setupMeshAndDst = async () => {
 
     // scene.add(mesh);
 
-    const cap = await gltfLoader.loadAsync("/Models/cap.glb")
+    const cap = await gltfLoader.loadAsync("./Models/cap.glb")
 
     cap.scene.scale.setScalar(20)
     cap.scene.rotation.y = Math.PI
